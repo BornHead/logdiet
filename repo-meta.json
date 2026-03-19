@@ -1,0 +1,7 @@
+{
+  "slug": "logdiet",
+  "name": "LogDiet",
+  "tagline": "Find noisy logs that should be removed, downgraded, or structured better.",
+  "stack": "python",
+  "generated_at": "2026-03-19 07:21 UTC"
+}
